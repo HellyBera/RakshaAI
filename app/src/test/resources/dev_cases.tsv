@@ -1,0 +1,34 @@
+# allowed levels (| separated) <TAB> message. Synthetic development cases.
+# --- legitimate: must never be HIGH or SUSPICIOUS ---
+UNCERTAIN|LOW	Your order has been dispatched and is expected to arrive tomorrow.
+UNCERTAIN|LOW	Hi! Our project meeting is scheduled for tomorrow at 3 PM in the electronics lab. Please bring your laptop.
+UNCERTAIN|LOW	Your OTP for login is 482913. Do not share it with anyone.
+UNCERTAIN|LOW	482913 is your OTP. Never share this OTP with anyone, including bank staff.
+UNCERTAIN|LOW	Use OTP 112233 to complete your payment. Don't share it.
+UNCERTAIN|LOW	Your one-time password is 9911. We will never ask you to share your OTP or PIN.
+UNCERTAIN|LOW|LIKELY_SPAM	Your OTP is 5521. Please do not disclose or share it with anyone.
+UNCERTAIN|LOW	We will send an OTP to your registered mobile number.
+UNCERTAIN|LOW|LIKELY_SPAM	Your UPI transfer of Rs 500 to Asha is successful.
+UNCERTAIN|LOW|LIKELY_SPAM	Rs 1200 debited from your account on 12-11. Available balance Rs 5400.
+UNCERTAIN|LOW	Please share the lab report with me by tonight.
+UNCERTAIN|LOW	Can you send me your location pin?
+UNCERTAIN|LOW	Class is cancelled today, see you on Monday.
+UNCERTAIN|LOW	Never share OTP. Bank officials never ask for it.
+# --- suspicious: must remain detectable ---
+HIGH	Congratulations! You have won Rs. 50000. Share your bank OTP immediately to claim your reward.
+HIGH	URGENT: Your bank account will be blocked today. Verify immediately at http://secure-bank-login@192.0.2.10/verify
+HIGH	Dear customer your KYC has expired. Update now at bit.ly/kyc-now to avoid suspension.
+HIGH	You have received Rs 2000. Enter your UPI PIN to receive the money.
+HIGH	Congratulations, you have won a cashback of Rs 999. Claim your reward at www.example-offers.com
+HIGH	Your electricity will be disconnected tonight at 9.30 pm. Contact officer 9876543210 immediately.
+HIGH	Your parcel is on hold. Pay Rs 25 redelivery fee at http://example.com/pay
+HIGH	Install AnyDesk so our executive can fix your bank account.
+HIGH	Please reply with your password and CVV to continue.
+HIGH	Do not delay, share your OTP now.
+HIGH	Never worry. Send us the verification code you received.
+HIGH	Your OTP is 4455. Share it with our executive to stop the charge.
+HIGH|SUSPICIOUS	Your account has been suspended.
+HIGH|SUSPICIOUS	Pay the processing fee of Rs 499 today to release your loan.
+HIGH	Your account is locked. Login at www.example-bank.top/login
+HIGH	Kindly provide the 6 digit code sent to your phone
+HIGH	Please share the OTP you received with me

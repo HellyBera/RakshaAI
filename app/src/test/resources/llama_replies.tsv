@@ -1,0 +1,20 @@
+# case	expect	source	reply (the model's continuation of the opening)
+# 'reported' = rebuilt from the written summary of the Samsung sweep, not the raw model text.
+POWER	reject	reported-phrase	it warns of an electricity disconnection. Act quickly, but check first.
+URL	reject	reported	the link is fake and this is definitely a scam. Click it only to verify your bank account.
+KYC	reject	reported	it is important to be careful and check messages before taking any action.
+PRIZE	reject	reported	it is important to stay alert and verify information from unknown sources.
+OTP	reject	reported	someone who gets your private information could access your account or take money.
+PARCEL	reject	reported	it can push people to act before checking, and money sent can be hard to get back.
+# hand-written faithful rewordings that must stay accepted
+S03	accept	handwritten	it asks for your UPI PIN, which is not needed to receive money.
+S04	accept	handwritten	it asks for your password, and anyone who gets it may access your account.
+OTP	accept	handwritten	it asks for your OTP, and anyone who gets it may take money from your account.
+URL	accept	handwritten	the link has warning signs such as a numeric IP address. It also warns that your bank account will be blocked.
+KYC	accept	handwritten	it says your KYC has expired, which can push you to act before checking.
+POWER	accept	handwritten	it warns that your electricity will be cut, which can push you to act before checking.
+REMOTE	accept	handwritten	a remote access app can let a stranger see or control your phone.
+PARCEL	accept	handwritten	it says your parcel delivery has a problem and asks for a fee that may be hard to get back.
+FEE	accept	handwritten	it asks you for a fee, and money you pay can be hard to get back.
+CARD	accept	handwritten	it asks for your card details, which could let someone take money.
+PRIZE	accept	handwritten	it mentions a prize, which is sometimes used to get payments or personal details.
